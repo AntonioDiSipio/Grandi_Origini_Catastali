@@ -35,6 +35,7 @@ Ciascun sistema locale è incentrato su uno specifico punto trigonometrico fonda
 - **`README.md`**: guida completa, parametri geodetici e istruzioni d'uso.
 - **`grandi_origini_catasto.csv`**: tabella con tutti i punti, coordinate ed elenco province per il caricamento diretto come layer vettoriale.
 - **`import_crs_qgis.py`**: script Python per l'inserimento batch di tutti i 29 sistemi di riferimento direttamente nel database locale di QGIS.
+- **`LICENSE`**: testo integrale della licenza GNU General Public License v3.0 (GPL-3.0).
 
 ---
 
@@ -275,10 +276,15 @@ Per visualizzare geograficamente le origini come vettori puntuali con le relativ
 
 ## 📄 Licenza d'Uso e Clausola di Esclusione della Responsabilità (Disclaimer)
 
-Il presente archivio, i file accessori e gli script sono distribuiti sotto licenza libera (ispirata alla Licenza MIT).
+Copyright © 2026 Antonio Di Sipio
+
+Il presente archivio, i file accessori e gli script sono distribuiti sotto licenza **GNU General Public License v3.0 (GPL-3.0)** (o, a scelta, qualsiasi versione successiva). Il testo completo della licenza è disponibile nel file [LICENSE](LICENSE).
 
 ### Condizioni d'Uso
-È concesso a chiunque il permesso di utilizzare, copiare, modificare, integrare, pubblicare e distribuire questo materiale, sia per finalità personali che professionali, didattiche o commerciali.
+In conformità ai termini della **GNU GPL v3.0**, chiunque è libero di utilizzare, copiare, modificare e ridistribuire questo materiale (anche per finalità professionali, didattiche o commerciali), a condizione di:
+- mantenere intatti gli avvisi di copyright e di licenza;
+- segnalare chiaramente le eventuali modifiche apportate;
+- distribuire eventuali opere derivate sotto la stessa licenza **GNU GPL v3.0** (copyleft), rendendone disponibile il codice sorgente.
 
 ### Esclusione di Responsabilità (As Is)
 > **ATTENZIONE / DISCLAIMER:**  

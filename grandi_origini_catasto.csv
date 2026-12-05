@@ -28,4 +28,3 @@ Numero;Punto;Nord;Est;Latitudine;Longitudine;Proiezione;Province
 30;Miradois (Osservatorio Capodimonte);4523895.55;2457265.54;40.86365124;14.25552353;+proj=cass +lat_0=40.86365124 +lon_0=14.25552353 +x_0=0 +y_0=0 +ellps=WGS84 +units=m +no_defs;Napoli (parte)
 31;Monte Petrella;4575392.36;2408326.59;41.32219558;13.6655907;+proj=cass +lat_0=41.32219558 +lon_0=13.6655907 +x_0=0 +y_0=0 +ellps=WGS84 +units=m +no_defs;Frosinone (parte), Littoria (parte)
 32;Marigliano;4530606.62;2474204.3;40.92522593;14.45600831;+proj=cass +lat_0=40.92522593 +lon_0=14.45600831 +x_0=0 +y_0=0 +ellps=WGS84 +units=m +no_defs;Napoli (parte)
-```[cite: 1]
